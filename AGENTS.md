@@ -13,7 +13,7 @@ Memorify reads a user's Telegram Saved Messages, turns each one into an **Item**
 
 ## Status and scope
 
-- Current phase: **0**. Update this line when a phase ships.
+- Current phase: **1**. Update this line when a phase ships.
 - The repository starts from a prototype (a FastAPI webhook for the Telegram Bot API with Gemini intent classification and unused `Task` and `Memory` models). Phase 0 restructures it. The intent classification, `Task` and `Memory` are retired.
 - Work on the current phase only. A later-phase idea goes into a GitHub issue, not into code.
 - Add no library, service or framework that `docs/ARCHITECTURE.md` does not list without the owner's approval. Follow Proposed choices by default and say so in the PR. Ask about Open ones.

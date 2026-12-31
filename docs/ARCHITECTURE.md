@@ -8,7 +8,7 @@ What we use, how it fits together, and what is still undecided. Written so that 
 - **Proposed**: the recommended default. Follow it, and say so in the PR if you rely on it.
 - **Open**: needs a decision or a fact check. Raise it with the owner. Do not pick silently.
 
-Current phase: **0** (see `docs/BUILD-ORDER.md`). Last reviewed: 2026-12-23.
+Current phase: **1** (see `docs/BUILD-ORDER.md`). Last reviewed: 2026-12-23.
 
 ## 1. What Memorify is
 
