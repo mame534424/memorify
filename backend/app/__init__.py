@@ -1,0 +1,1 @@
+"""Memorify backend application package."""
